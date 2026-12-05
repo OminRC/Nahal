@@ -1,0 +1,33 @@
+# Claude Code
+.claude/
+
+# Secrets / local env
+.env
+*.keystore
+*.jks
+keystore.properties
+
+# Gradle
+.gradle/
+build/
+app/build/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local Android SDK config (machine-specific paths)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

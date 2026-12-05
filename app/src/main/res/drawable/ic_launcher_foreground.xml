@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- تنه -->
+    <path
+        android:pathData="M51,78 L51,52 C51,52 49,40 54,40 C59,40 57,52 57,52 L57,78 Z"
+        android:fillColor="#6D4C41" />
+    <!-- شاخه و برگ‌ها -->
+    <path
+        android:pathData="M54,52 C34,52 28,34 40,22 C48,12 62,14 66,26 C78,30 78,46 62,50 C58,52 56,52 54,52 Z"
+        android:fillColor="#2E7D32" />
+    <path
+        android:pathData="M44,36 C38,30 40,20 50,18 C58,16 66,22 64,32 C72,34 70,44 60,44 C50,46 42,44 44,36 Z"
+        android:fillColor="#66BB6A" />
+    <!-- زمین -->
+    <path
+        android:pathData="M30,80 L78,80 L78,84 L30,84 Z"
+        android:fillColor="#4E342E" />
+</vector>

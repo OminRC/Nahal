@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نهال</string>
+    <string name="app_tagline">قفل تمرکز آفلاین</string>
+
+    <!-- دسترس‌پذیری -->
+    <string name="accessibility_service_label">قفل تمرکز نهال</string>
+    <string name="accessibility_service_description">وقتی قفل تمرکز فعال است، این سرویس تشخیص می‌دهد که آیا اپ دیگری (غیر از تلفن و پیامک) باز شده و شما را به صفحه‌ی قفل برمی‌گرداند. هیچ داده‌ای جمع‌آوری یا ارسال نمی‌شود.</string>
+
+    <!-- صفحه‌ی تنظیم -->
+    <string name="setup_title">نهالت رو بکار</string>
+    <string name="setup_subtitle">یه مدت تعیین کن، گوشی رو کنار بگذار، بگذار نهال رشد کند</string>
+    <string name="setup_duration_label">مدت زمان قفل (دقیقه)</string>
+    <string name="setup_trusted_contact_title">مخاطب معتمد (برای خروج اضطراری)</string>
+    <string name="setup_trusted_contact_name">نام مخاطب</string>
+    <string name="setup_trusted_contact_phone">شماره تلفن مخاطب</string>
+    <string name="setup_pin_title">رمز شخصی (راه اضطراری دوم)</string>
+    <string name="setup_pin_label">یک رمز ۴ تا ۶ رقمی وارد کن</string>
+    <string name="setup_pin_confirm_label">تکرار رمز</string>
+    <string name="setup_permissions_title">دسترسی‌های لازم</string>
+    <string name="setup_permission_accessibility">فعال‌سازی سرویس دسترس‌پذیری</string>
+    <string name="setup_permission_device_admin">فعال‌سازی مدیر دستگاه (جلوگیری از حذف ناگهانی)</string>
+    <string name="setup_permission_sms">اجازه‌ی ارسال و دریافت پیامک</string>
+    <string name="setup_permission_notifications">اجازه‌ی نمایش اعلان</string>
+    <string name="setup_permission_grant">فعال کن</string>
+    <string name="setup_permission_granted">فعال شد</string>
+    <string name="setup_start_button">شروع قفل و کاشت نهال</string>
+    <string name="setup_error_duration">یک مدت زمان معتبر وارد کن</string>
+    <string name="setup_error_contact">نام و شماره‌ی مخاطب معتمد را کامل کن</string>
+    <string name="setup_error_pin">رمز باید ۴ تا ۶ رقم باشد و با تکرارش یکسان باشد</string>
+    <string name="setup_error_permissions">برای شروع، همه‌ی دسترسی‌های بالا را فعال کن</string>
+
+    <!-- صفحه‌ی قفل -->
+    <string name="lock_time_remaining">زمان باقی‌مانده</string>
+    <string name="lock_grown_message">نهالت تبدیل به درخت شد! 🌳</string>
+    <string name="lock_emergency_button">خروج اضطراری</string>
+    <string name="lock_allowed_apps_hint">در این مدت فقط تلفن، پیامک و اعلان‌ها در دسترس‌اند</string>
+
+    <!-- خروج اضطراری -->
+    <string name="emergency_title">خروج اضطراری</string>
+    <string name="emergency_subtitle">یکی از دو راه زیر را انتخاب کن</string>
+    <string name="emergency_trusted_option_title">درخواست از %1$s</string>
+    <string name="emergency_trusted_option_desc">یک کد برای مخاطب معتمدت پیامک می‌شود؛ با پاسخ او قفل باز می‌شود</string>
+    <string name="emergency_trusted_send">ارسال درخواست</string>
+    <string name="emergency_trusted_waiting">در انتظار پاسخ %1$s …</string>
+    <string name="emergency_trusted_time_left">اعتبار کد تا %1$s دیگر</string>
+    <string name="emergency_trusted_confirmed">%1$s قفل را باز کرد</string>
+    <string name="emergency_trusted_cancel">انصراف از درخواست</string>
+    <string name="emergency_pin_option_title">باز کردن با رمز شخصی</string>
+    <string name="emergency_pin_option_desc">این راه عمداً با تأخیر همراه است تا تصمیم عجولانه نباشد</string>
+    <string name="emergency_pin_enter">رمزت را وارد کن</string>
+    <string name="emergency_pin_wrong">رمز اشتباه است</string>
+    <string name="emergency_pin_confirm_wait">برای تمرکز بیشتر، %1$d ثانیه صبر کن</string>
+    <string name="emergency_pin_confirm_button">بله، مطمئنم؛ قفل را باز کن</string>
+    <string name="emergency_back">بازگشت به قفل</string>
+
+    <!-- اعلان‌ها -->
+    <string name="notification_channel_name">قفل تمرکز نهال</string>
+    <string name="notification_channel_desc">نمایش وضعیت و زمان باقی‌مانده‌ی قفل تمرکز</string>
+    <string name="notification_title_active">قفل تمرکز فعال است</string>
+    <string name="notification_text_active">%1$s باقی‌مانده تا نهالت رشد کند</string>
+    <string name="notification_title_done">نهالت تبدیل به درخت شد 🌳</string>
+    <string name="notification_text_done">قفل تمرکز به پایان رسید. آفرین!</string>
+
+    <!-- پیامک -->
+    <string name="sms_unlock_request_body">درخواست خروج زودهنگام از قفل تمرکز نهال. اگر تایید می‌کنی، همین کد را برای این شماره پیامک کن: %1$d</string>
+    <string name="sms_unlock_confirmed_toast">قفل با تایید %1$s باز شد</string>
+</resources>
